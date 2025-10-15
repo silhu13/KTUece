@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI-Powered Petrol Pump Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app__header">
+      <h1>AI-Powered Petrol Pump Simulator</h1>
+      <p class="subtitle">Simulate fueling and payment with multi-agent orchestration</p>
+    </header>
+
+    <main class="app__main">
+      <section class="card">
+        <div class="form-grid">
+          <label for="fuelType">Fuel Type</label>
+          <select id="fuelType">
+            <option value="petrol">Petrol (₹100/L)</option>
+            <option value="diesel">Diesel (₹90/L)</option>
+          </select>
+
+          <label for="amount">Amount (₹)</label>
+          <input id="amount" type="number" min="1" step="1" placeholder="Enter amount in ₹" />
+
+          <div class="btn-row">
+            <button id="startBtn" class="btn primary">Start Pump</button>
+            <button id="clearBtn" class="btn ghost" title="Clear previous session">Clear</button>
+          </div>
+        </div>
+
+        <div class="meter">
+          <div class="meter__track">
+            <div id="meterFill" class="meter__fill"></div>
+          </div>
+          <div class="meter__labels">
+            <span id="meterLiters">0.00 L</span>
+            <span id="meterRupees">₹0</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Status</h2>
+        <div id="status" class="status"></div>
+      </section>
+    </main>
+
+    <footer class="app__footer">
+      <span>Fuel prices for simulation: Petrol ₹100/L, Diesel ₹90/L. Payment success ≈ 90%.</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
